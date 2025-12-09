@@ -28,7 +28,9 @@ const init = function () {
   for (let i = 0; i < scores.length; i++) {
     document.getElementById(`score--${i}`).textContent = 0;
     document.getElementById(`current--${i}`).textContent = 0;
-    document.querySelector(`.player--${i}`).classList.remove('player--winner');
+    document
+      .querySelector(`.player--${i}`)
+      .classList.remove('player--winner', 'player--active');
   }
 
   player0El.classList.add('player--active');

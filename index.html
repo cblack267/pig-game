@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -30,7 +30,25 @@
       <button class="btn btn--new">🔄 New game</button>
       <button class="btn btn--roll">🎲 Roll dice</button>
       <button class="btn btn--hold">📥 Hold</button>
+      <button class="btn btn--rules show-modal">❓ Instructions</button>
     </main>
+    <div class="modal hidden">
+      <button class="close-modal">&times;</button>
+      <h1>Game Rules ❓</h1>
+      <p>
+        Game starts with player 1 rolling the dice. A player continues to roll
+        until they either "hold" and add the current score to their total score,
+        or they roll a 1.
+      </p>
+
+      <p>
+        If they roll a 1, they lose their turn and the other player goes again.
+        The first player to get 100 or more wins! Hit 'new game if you would
+        like to play again.
+      </p>
+    </div>
+    <div class="overlay hidden"></div>
     <script src="script.js"></script>
+    <script src="modal.js"></script>
   </body>
 </html>
